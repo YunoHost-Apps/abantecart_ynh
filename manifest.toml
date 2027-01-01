@@ -7,7 +7,7 @@ name = "Abantecart"
 description.en = "Ecommerce platform to power online retail"
 description.fr = "Plateforme de commerce électronique pour la vente au détail en ligne"
 
-version = "1.4.4~ynh1"
+version = "1.4.5~ynh1"
 
 maintainers = []
 
@@ -20,7 +20,7 @@ userdoc = "https://abantecart.atlassian.net/wiki/spaces/AD/overview?homepageId=3
 code = "https://github.com/abantecart/abantecart-src"
 
 [integration]
-yunohost = ">= 11.2.20"
+yunohost = ">= 12.1.40"
 architectures = "all"
 multi_instance = false
 
@@ -48,8 +48,8 @@ ram.runtime = "50M"
 
 [resources]
     [resources.sources.main]
-    url = "https://github.com/abantecart/abantecart-src/archive/refs/tags/1.4.4.tar.gz"
-    sha256 = "8f49e8b84501349f575b5467f5b74460074cad8fc7363285202359689019ce8c"
+    url = "https://github.com/abantecart/abantecart-src/archive/refs/tags/1.4.5.tar.gz"
+    sha256 = "fc866d789ec00a7d2ce35a2a0d84545e421815f8bc542e60b770759033be4c57"
     autoupdate.strategy = "latest_github_tag"
 
     [resources.system_user]
